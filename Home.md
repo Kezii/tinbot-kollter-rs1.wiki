@@ -66,9 +66,14 @@ Front tire: 120/70-17
 
 Rear tire: 150/55-17
 
+### Problem
+
+From the factory, the wheels are not balanced and the tires are of poor quality
+
 ###  Problem
 
 150/55-17 tires are hard to find in the European market, 150/60-17 are available but illegal to install, we are expecting the manufacturer to ratify the installation of different tires that are easier to find
+
 
 ### Mod
 Some owners changed the rear rim to fit 180/55-17 tires
