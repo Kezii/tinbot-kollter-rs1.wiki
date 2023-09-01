@@ -1,5 +1,6 @@
 Welcome to the Tinbot RS1 / Kollter RS1 wiki!
 
+
 ![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/a9da1a0e-28eb-473f-8c7e-931ed3f48b43)
 
 The RS1 is a Chinese motorcycle released in 2022 under the brand "Tinbot" or "Kollter"
@@ -49,14 +50,13 @@ There seems to be a **severe** design / manufacturing problem, some owners repor
 TODO
 
 # On-board charger
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/4eea512f-2758-4835-9df6-60703680e74f" width=30% align="right">
 
 Unknown specs and manufacturer
 
 It seems to charge the battery at about 20A
 
 Around 1500w of AC power consumtion
-
-![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/4eea512f-2758-4835-9df6-60703680e74f)
 
 
 TODO
