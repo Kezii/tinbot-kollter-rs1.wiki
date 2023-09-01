@@ -51,9 +51,10 @@ TODO
 # Wheels and tires
 
 Front tire: 120/70-17
+
 Rear tire: 150/55-17
 
-**Problem***: 150/55-17 tires are hard to find in the european market, we are expecting the manufacturer to ratify the installation of different tires, for example 150/60-17
+**Problem***: 150/55-17 tires are hard to find in the European market, we are expecting the manufacturer to ratify the installation of different tires, for example 150/60-17
 
 # brake system
 
