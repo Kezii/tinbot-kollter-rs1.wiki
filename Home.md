@@ -7,6 +7,8 @@ The RS1 is a Chinese motorcycle released in 2022 under the brand "Tinbot" or "Ko
 # Specs and components
 
 ## Battery
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/7adcddbd-9f5f-45ec-aff1-29d49e01215f" width=30% align="right">
+
 The battery and most components seems to be OEM fabricated by "BLUE STONE New Power" http://www.bluestone-ev.com/en/
 
 Specs:
@@ -18,17 +20,16 @@ Apparently a 20s of 71200 cells, the BMS seems to be external in the front of th
 
 
 
-![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/7adcddbd-9f5f-45ec-aff1-29d49e01215f)
 
 # Traction inverter
 
 The traction inverter seems to be a FarDriver ND721800 or similar
 
-![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/8c2a182a-b5d5-4d3d-80a9-f21ed91480fd)
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/8c2a182a-b5d5-4d3d-80a9-f21ed91480fd" width=20%>
 
-![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/5ce7ef76-e449-4973-97ce-836cd05e54e1)
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/5ce7ef76-e449-4973-97ce-836cd05e54e1" width=20%>
 
-![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/62be7b1e-4f6c-4f57-a8f9-747bb438eab7)
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/62be7b1e-4f6c-4f57-a8f9-747bb438eab7" width=20%>
 
 Source: https://www.far-driver.com/nd721800/
 
