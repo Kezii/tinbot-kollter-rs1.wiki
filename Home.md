@@ -78,7 +78,7 @@ From the factory, the wheels are not balanced and the tires are of poor quality
 ### Mod
 Some owners changed the rear rim to fit 180/55-17 tires
 
-# brake system
+# Brake system
 
 The motorcycle features two front discs and one rear disc, it is equipped with ABS, the ABS is reported to be working correctly
 
