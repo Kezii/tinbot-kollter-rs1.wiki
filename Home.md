@@ -75,7 +75,24 @@ Some owners changed the rear rim to fit 180/55-17 tires
 
 # brake system
 
-TODO
+The motorcycle features two front discs and one rear disc
+
+###
+
+### Problem 
+
+The brake system feels undersized for the bike's weight and power, the deceleration is not very powerful and braking at high speed can incur in unwanted vibrations and oscillations, caution is advised if suing the stock braking system
+
+
+### Problem
+
+Most owners report random unexpected stiffening of the front brake lever, also at low speeds and in non emergency braking scenarios, it seems to be caused by the erroneous operation of the ABS pump
+
+The exact reason of why this happens is unknown
+
+It doesn't seem to be an urgent safety concern, since it's still possible to brake, but it may cause confusion in an emergency scenario
+
+
 
 
 
