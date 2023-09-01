@@ -14,7 +14,7 @@ Specs:
 * 117Ah
 * 8.6kWh
 
-Apparently a 20s of 71200 cells, the BMS seems to be external in the front of the byke, the manufacturer is unknown but probably BLUESTONE
+Apparently a 20s of 71200 cells, the BMS seems to be external in the front of the bike, the manufacturer is unknown but probably BLUESTONE
 
 
 
