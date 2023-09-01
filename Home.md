@@ -41,6 +41,10 @@ TODO
 
 Probably a BLUESTONE oem
 
+### Problem
+
+There seems to be a **severe** design / manufacturing problem, some owners report a bearing failure inside the gearbox with less than 1000Km
+
 TODO
 
 # On-board charger
