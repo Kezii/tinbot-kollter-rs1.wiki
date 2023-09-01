@@ -8,7 +8,8 @@ The RS1 is a Chinese motorcycle released in 2022 under the brand "Tinbot" or "Ko
 # Specs and components
 
 ## Battery
-<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/7adcddbd-9f5f-45ec-aff1-29d49e01215f" width=30% align="right">
+<img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/26251fcb-a72d-4452-8e6c-60120b9bd80c" width=20% align="right">
+
 
 The battery and most components seems to be OEM fabricated by "BLUE STONE New Power" http://www.bluestone-ev.com/en/
 
