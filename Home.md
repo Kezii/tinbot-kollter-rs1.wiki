@@ -34,16 +34,26 @@ Source: https://www.far-driver.com/nd721800/
 
 # Motor
 Probably a BLUESTONE oem
+
 TODO
 
 # Gearbox
 
 Probably a BLUESTONE oem
+
 TODO
 
 # On-board charger
-
 unknown
+
+TODO
+
+# Wheels and tires
+
+TODO
+
+# brake system
+
 TODO
 
 
