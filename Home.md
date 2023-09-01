@@ -44,7 +44,15 @@ Probably a BLUESTONE oem
 TODO
 
 # On-board charger
-unknown
+
+Unknown specs and manufacturer
+
+It seems to charge the battery at about 20A
+
+Around 1500w of AC power consumtion
+
+![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/4eea512f-2758-4835-9df6-60703680e74f)
+
 
 TODO
 
