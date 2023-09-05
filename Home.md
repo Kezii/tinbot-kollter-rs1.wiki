@@ -42,6 +42,9 @@ TODO
 
 # Gearbox
 
+<img width="20%" align="right" alt="rs1 gearbox" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/fde4580b-ceef-482c-a398-98518a1a9194">
+
+
 Probably a BLUESTONE oem
 
 ### Problem
