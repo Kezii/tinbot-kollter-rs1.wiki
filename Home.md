@@ -48,7 +48,11 @@ Probably a BLUESTONE oem
 
 There seems to be a **severe** design / manufacturing problem, some owners report a bearing failure inside the gearbox after less than 1000km
 
-TODO
+<img width="30%" alt="rs1 bearing failure" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/d9af8d4a-7910-4775-997c-b24a206f5d85">
+
+The manufacturer said that for late model, the bearing has been replaced with a tougher ceramic one.
+The bearing dimensions are 37 x 25 x 7 mm
+
 
 # On-board charger
 <img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/4eea512f-2758-4835-9df6-60703680e74f" width=30% align="right">
