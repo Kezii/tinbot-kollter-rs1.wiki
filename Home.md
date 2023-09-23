@@ -38,7 +38,8 @@ There are 3 currently known revisions of the Gearbox
 Initial design, it's prone to failure, the exact cause is unclear
 
 ## Revision 2
-A ball bearing on the motor input side was added, this can be retrofitted to a first revision Gearbox as the cast is the same and the space for the bearing is present
+Same casting as Rev 1 but a ball bearing on the motor input side is added
+This change can probably be retrofitted on a Rev 1 gearbox
 
 ### Problem
 
@@ -52,7 +53,7 @@ The bearing dimensions are 37 x 25 x 7 mm
 
 ## Revision 3
 
-This has yet to be released, it's supposed to be a new casting with a new design, supposedly it'll fix all reliability issues, expected for October 2023
+This has yet to be released, it's supposed to be a new casting with a new design, supposedly all reliability issues should be fixed, expected for October 2023
 
 
 # Traction inverter
