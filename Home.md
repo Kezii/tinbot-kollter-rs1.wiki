@@ -1,9 +1,9 @@
-Welcome to the Tinbot RS1 / Kollter RS1 wiki!
+Welcome to the Tinbot RS1 / Kollter RS1 / Masai RS1 wiki!
 
 
 ![immagine](https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/a9da1a0e-28eb-473f-8c7e-931ed3f48b43)
 
-The RS1 is a Chinese motorcycle released in 2022 under the brand "Tinbot" or "Kollter"
+The RS1 is a Chinese motorcycle released in 2022 under different brands
 
 # Specs and components
 
@@ -22,6 +22,38 @@ Apparently a 20s of 21700 cells, the BMS seems to be external in the front of th
 
 
 
+# Motor
+Probably a BLUESTONE oem
+
+TODO
+
+# Gearbox
+
+<img width="20%" align="right" alt="rs1 gearbox" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/fde4580b-ceef-482c-a398-98518a1a9194">
+
+
+There are 3 currently known revisions of the Gearbox
+
+## Revision 1
+Initial design, it's prone to failure, the exact cause is unclear
+
+## Revision 2
+A ball bearing on the motor input side was added, this can be retrofitted to a first revision Gearbox as the cast is the same and the space for the bearing is present
+
+### Problem
+
+This ball bearing is prone to failure
+
+<img width="30%" alt="rs1 bearing failure" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/d9af8d4a-7910-4775-997c-b24a206f5d85">
+
+The manufacturer says that for late models, the bearing has been replaced with a tougher ceramic one, this has yet to be confirmed.
+
+The bearing dimensions are 37 x 25 x 7 mm
+
+## Revision 3
+
+This has yet to be release, expected for october 2023
+
 
 # Traction inverter
 
@@ -34,28 +66,6 @@ The traction inverter seems to be a FarDriver ND721800 or similar
 <img src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/62be7b1e-4f6c-4f57-a8f9-747bb438eab7" width=20%>
 
 Source: https://www.far-driver.com/nd721800/
-
-# Motor
-Probably a BLUESTONE oem
-
-TODO
-
-# Gearbox
-
-<img width="20%" align="right" alt="rs1 gearbox" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/fde4580b-ceef-482c-a398-98518a1a9194">
-
-
-Probably a BLUESTONE oem
-
-### Problem
-
-There seems to be a **severe** design / manufacturing problem, some owners report a bearing failure inside the gearbox after less than 1000km
-
-<img width="30%" alt="rs1 bearing failure" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/d9af8d4a-7910-4775-997c-b24a206f5d85">
-
-The manufacturer says that for late models, the bearing has been replaced with a tougher ceramic one, this has yet to be confirmed.
-
-The bearing dimensions are 37 x 25 x 7 mm
 
 
 # On-board charger
