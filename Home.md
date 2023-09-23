@@ -52,7 +52,7 @@ The bearing dimensions are 37 x 25 x 7 mm
 
 ## Revision 3
 
-This has yet to be release, expected for october 2023
+This has yet to be released, it's supposed to be a new casting with a new design, supposedly it'll fix all reliability issues, expected for October 2023
 
 
 # Traction inverter
