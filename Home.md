@@ -39,7 +39,10 @@ Initial design, it's prone to failure, the exact cause is unclear
 
 ## Revision 2
 Same casting as Rev 1 but a ball bearing on the motor input side is added
+
 This change can probably be retrofitted on a Rev 1 gearbox
+
+The gen2 gearbox makes significantly less noise than gen1
 
 ### Problem
 
