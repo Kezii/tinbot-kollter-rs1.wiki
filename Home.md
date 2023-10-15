@@ -25,7 +25,8 @@ Apparently a 20s of 21700 cells, the BMS seems to be external in the front of th
 # Motor
 Probably a BLUESTONE oem
 
-TODO
+
+<img width="20%" alt="rs1 motor" src="https://github.com/Kezii/tinbot-kollter-rs1/assets/3357750/e364c33a-ab0d-4648-a3da-ae5fdace0c55">
 
 # Gearbox
 
